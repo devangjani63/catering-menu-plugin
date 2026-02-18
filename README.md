@@ -1,31 +1,50 @@
 # Catering Menu Plugin
 
-A custom WordPress plugin that allows catering businesses to create dynamic menus with unlimited menu and submenu options and generate downloadable PDFs using dompdf.
+A production-ready WordPress plugin that enables catering businesses to create structured menus with unlimited categories and subcategories and generate downloadable PDF menus using dompdf.
 
 ---
 
-## 🚀 Features
+## 🔥 Key Features
 
-- Unlimited menu & submenu creation
-- Frontend display using shortcode
-- PDF generation using dompdf
-- Custom CSS styling
-- JavaScript interactions
-- Clean plugin architecture
+- Unlimited menu & submenu structure
+- Dynamic frontend rendering
+- PDF export functionality
+- Clean shortcode implementation
+- Custom CSS & JS handling
+- Modular plugin structure
 
 ---
 
-## 🛠 Technologies Used
+## 🧠 Technical Highlights
 
-- PHP
-- WordPress Hooks & Shortcodes
+- Uses WordPress hooks & filters
+- Shortcode-based rendering
+- Secure data handling
+- Organized library integration (dompdf)
+- Separated CSS & JS assets
+- Clean root-level plugin architecture
+
+---
+
+## 🛠 Tech Stack
+
+- PHP (WordPress Plugin API)
 - JavaScript
 - CSS
-- dompdf (PDF generation library)
+- dompdf (PDF generation)
 
 ---
 
-## 📂 Plugin Structure
+## 📦 Installation
+
+1. Download the plugin folder
+2. Upload to `/wp-content/plugins/`
+3. Activate from WordPress Admin
+4. Insert shortcode in any page
+
+---
+
+## 📁 Folder Structure
 
 catering-menu.php  
 menu.css  
@@ -34,23 +53,16 @@ lib/dompdf
 
 ---
 
-## 📌 Installation
+## 📌 Use Case
 
-1. Upload plugin folder to `/wp-content/plugins/`
-2. Activate from WordPress admin panel
-3. Use shortcode to display menu
-
----
-
-## 💡 Use Case
-
-Designed for catering businesses who need:
-- Structured digital menus
-- Printable PDF menus
-- Customizable submenu options
+Built for catering businesses that need:
+- Structured digital menu presentation
+- PDF export capability
+- Flexible menu management
 
 ---
 
 ## 👨‍💻 Author
 
-Devang Jani
+Devang Jani  
+WordPress Developer & Performance Marketing Specialist

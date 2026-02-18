@@ -62,6 +62,19 @@ Built for catering businesses that need:
 
 ---
 
+## 📸 Screenshots
+
+### Admin Panel
+![Admin Panel](assets/admin-panel.PNG)
+
+### Frontend View
+![Frontend View](assets/front-end.PNG)
+
+### Menu Sections
+![Menu Sections](assets/menu-sections.PNG)
+
+---
+
 ## 👨‍💻 Author
 
 Devang Jani  

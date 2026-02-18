@@ -1,0 +1,372 @@
+/* ===============================
+   MOBILE FIRST BASE
+   =============================== */
+
+.cm-wrapper {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 16px;
+}
+
+/* ===============================
+   TOP MENU
+   =============================== */
+
+.cm-top {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  margin-bottom: 24px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+}
+
+.cm-tabs {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.cm-tab {
+  width: 100%;
+  text-align: center;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  color: #222;
+  background: #fafafa;
+}
+
+.cm-tab.active {
+  background: linear-gradient(135deg, #d4af37, #c89b3c);
+  color: #fff;
+  border-color: transparent;
+}
+
+.cm-download {
+  width: 100%;
+  padding: 14px;
+  background: #c62828;
+  color: #fff;
+  text-align: center;
+  border-radius: 14px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* ===============================
+   HEADER
+   =============================== */
+
+.cm-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.cm-header h2 {
+  color: #c89b3c;
+  font-size: 22px;
+  margin-bottom: 6px;
+}
+
+.cm-header p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* ===============================
+   SUBMENU / CATEGORIES
+   =============================== */
+
+.cm-sidebar {
+  background: linear-gradient(180deg,#9b2c2c,#c2410c);
+  padding: 20px;               /* ✅ more breathable */
+  border-radius: 18px;
+}
+
+.cm-cat {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.14);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;       /* ✅ no underline */
+  transition: all 0.25s ease;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.cm-cat:hover {
+  background: rgba(255,255,255,0.22);
+}
+
+.cm-cat.active {
+  background: rgba(255,255,255,0.85);
+  color: #9b2c2c;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* ===============================
+   CONTENT
+   =============================== */
+
+.cm-content {
+  margin-top: 24px;
+}
+
+.cm-title {
+  background: #fff7e6;
+  color: #c89b3c;
+  border: 2px dashed #c89b3c;
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin-bottom: 16px;
+  font-size: 15px;
+}
+
+/* ===============================
+   MENU ITEMS – 2 COLUMN LIST
+   =============================== */
+
+.cm-items {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  display: grid;                       /* ✅ 2 column list */
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px 16px;
+}
+
+.cm-item {
+  padding: 10px 0;
+  border-bottom: 1px dashed #ddd;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.cm-item .dashicons {
+  color: #c89b3c;
+  font-size: 16px;
+}
+
+.cm-item:last-child {
+  border-bottom: none;
+}
+
+/* ===============================
+   EMPTY STATE
+   =============================== */
+
+.cm-empty {
+  padding: 24px;
+  background: #faf7f0;
+  border: 1px dashed #c89b3c;
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+}
+
+/* ===============================
+   DESKTOP ENHANCEMENT
+   =============================== */
+
+@media (min-width: 992px) {
+
+  .cm-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .cm-tabs {
+    display: flex;
+  }
+
+  .cm-box {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 40px;
+  }
+
+  .cm-sidebar {
+    position: sticky;
+    top: 120px;
+  }
+
+  .cm-items {
+    grid-template-columns: repeat(3, 1fr); /* desktop stays richer */
+  }
+}
+
+/* ===============================
+   FIX 1: REMOVE UNDERLINE FROM SUBMENU TEXT
+   =============================== */
+
+.cm-cat,
+.cm-cat:hover,
+.cm-cat:focus,
+.cm-cat:active {
+  text-decoration: none !important;
+}
+
+
+/* ===============================
+   FIX 2: ADD BREATHING SPACE TO RED SUBMENU CONTAINER
+   =============================== */
+
+.cm-sidebar {
+  padding: 24px;          /* increased from 14/16 */
+}
+
+
+/* ===============================
+   DESKTOP REFINEMENT ONLY
+   =============================== */
+
+@media (min-width: 992px) {
+
+  /* ---------- TOP MENU (DESKTOP) ---------- */
+
+  .cm-top {
+    display: grid;
+    grid-template-columns: 1fr auto; /* tabs | download */
+    align-items: center;
+    gap: 24px;
+    padding: 20px 24px;
+  }
+
+  .cm-tabs {
+    display: flex;
+    gap: 12px;
+  }
+
+  .cm-tab {
+    min-width: 110px;
+    padding: 10px 18px;
+    font-size: 14px;
+  }
+
+  .cm-download {
+    padding: 12px 22px;
+    font-size: 14px;
+    white-space: nowrap;
+  }
+
+  /* ---------- MAIN LAYOUT ---------- */
+
+  .cm-box {
+    grid-template-columns: 280px minmax(0, 1fr);
+  }
+
+  .cm-content {
+    max-width: 820px; /* prevent over-stretch */
+  }
+
+  /* ---------- ITEM GRID (DESKTOP ONLY) ---------- */
+
+  .cm-items {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px 28px;
+  }
+
+  .cm-item {
+    padding: 10px 0;
+    border-bottom: 1px dashed #e0e0e0;
+  }
+
+  /* ---------- SECTION TITLE ---------- */
+
+  .cm-title {
+    max-width: 820px;
+  }
+}
+
+/* ===============================
+   DESKTOP MASTER CONTAINER
+   =============================== */
+
+@media (min-width: 992px) {
+
+  .cm-wrapper {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 32px 36px;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.08);
+  }
+
+}
+
+/* ===============================
+   DESKTOP HEADER HIGHLIGHT
+   =============================== */
+
+@media (min-width: 992px) {
+
+  .cm-header {
+    background: #fff7e6;              /* light warm tone */
+    border-radius: 14px;
+    padding: 24px 28px;
+    margin-bottom: 40px;
+  }
+
+}
+
+/* ===============================
+   REMOVE UNDERLINES FROM TOP MENU
+   =============================== */
+
+.cm-tab,
+.cm-tab:hover,
+.cm-tab:focus,
+.cm-tab:active {
+  text-decoration: none !important;
+}
+
+/* ===============================
+   TOP MENU – CLEAN LINKS + HOVER
+   =============================== */
+
+/* Remove underline from download button */
+.cm-download,
+.cm-download:hover,
+.cm-download:focus,
+.cm-download:active {
+  text-decoration: none !important;
+}
+
+/* Shared hover transition */
+.cm-tab,
+.cm-download {
+  transition: 
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+/* Hover effect for top menu tabs */
+.cm-tab:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+}
+
+/* Hover effect for download button */
+.cm-download:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(198,40,40,0.35);
+}
